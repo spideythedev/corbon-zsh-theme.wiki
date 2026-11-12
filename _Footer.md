@@ -1,5 +1,3 @@
----
-
 <p align="center">
   Copyright © 2026 <a href="https://github.com/spideythedev">Fahad Malik</a>.
   <br>
